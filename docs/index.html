@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RexLex</title>
+  <meta name="description" content="RexLex: legislație internă, europeană, convenții și tratate, disponibile și fără internet.">
+  <meta name="theme-color" content="#1b2a4a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="RexLex">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bara" id="bara">
+    <button class="btn-icon" id="btn-inapoi" aria-label="Înapoi" hidden>
+      <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <a class="bara-marca" href="#/" id="bara-marca" aria-label="Acasă">
+      <img src="img/favicon.png" alt="" width="28" height="28"><span>RexLex</span>
+    </a>
+    <h1 class="bara-titlu" id="bara-titlu"></h1>
+    <div class="bara-actiuni">
+      <button class="btn-icon" id="btn-limba" aria-label="Schimbă limba" hidden><span id="eticheta-limba">EN</span></button>
+      <button class="btn-icon" id="btn-cuprins" aria-label="Cuprins" hidden>
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      </button>
+      <a class="btn-icon" href="#/cauta" id="btn-cauta" aria-label="Caută">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </a>
+      <button class="btn-icon btn-aa" id="btn-setari" aria-label="Mărime text și temă">Aa</button>
+    </div>
+  </header>
+
+  <div class="setari" id="setari" hidden>
+    <div class="setari-rand">
+      <span>Mărime text</span>
+      <div class="grup-btn">
+        <button id="font-minus" aria-label="Micșorează textul">A−</button>
+        <output id="font-val">100%</output>
+        <button id="font-plus" aria-label="Mărește textul">A+</button>
+      </div>
+    </div>
+    <div class="setari-rand">
+      <span>Temă</span>
+      <div class="grup-btn" role="radiogroup">
+        <button data-tema="auto" role="radio">Auto</button>
+        <button data-tema="light" role="radio">Zi</button>
+        <button data-tema="dark" role="radio">Noapte</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="continut" tabindex="-1"></main>
+
+  <aside class="cuprins" id="cuprins" aria-label="Cuprins" hidden>
+    <div class="cuprins-cap">
+      <strong>Cuprins</strong>
+      <button class="btn-icon" id="cuprins-inchide" aria-label="Închide cuprinsul">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <input type="search" id="cuprins-filtru" placeholder="Filtrează (ex. 12, tratat)…" aria-label="Filtrează cuprinsul">
+    <nav id="cuprins-lista"></nav>
+  </aside>
+  <div class="voal" id="voal" hidden></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="banner" id="banner-actualizare" hidden>
+    <span>Este disponibilă o versiune nouă a conținutului.</span>
+    <button id="btn-actualizeaza">Actualizează</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "sectiuni": [
+    {"id": "interna", "titlu": "Legislație internă", "descriere": "Legi, ordonanțe și ordine ale autorităților române"},
+    {"id": "europeana", "titlu": "Legislație europeană", "descriere": "Regulamente și decizii ale Uniunii Europene"},
+    {"id": "conventii", "titlu": "Convenții și tratate", "descriere": "Tratate internaționale la care România este parte"}
+  ],
+  "acte": [
+    {
+      "id": "legea-590-2003",
+      "sectiune": "interna",
+      "scurt": "Legea nr. 590/2003",
+      "titlu": "Legea nr. 590/2003 privind tratatele",
+      "surse": {"ro": [{"tip": "justro", "doc": 49010}]}
+    },
+    {
+      "id": "oug-202-2008",
+      "sectiune": "interna",
+      "scurt": "OUG nr. 202/2008",
+      "titlu": "Ordonanța de urgență a Guvernului nr. 202/2008 privind punerea în aplicare a sancțiunilor internaționale",
+      "nota": "Forma consolidată, care include modificările aduse prin OUG nr. 135/2024, OUG nr. 66/2025 și Legea nr. 224/2025.",
+      "legate": ["oug-135-2024", "opanaf-405-2025", "reg-ue-833-2014", "reg-ue-269-2014"],
+      "surse": {"ro": [{"tip": "justro", "doc": 100041}]}
+    },
+    {
+      "id": "oug-135-2024",
+      "sectiune": "interna",
+      "scurt": "OUG nr. 135/2024",
+      "titlu": "Ordonanța de urgență a Guvernului nr. 135/2024 pentru modificarea și completarea OUG nr. 202/2008 privind punerea în aplicare a sancțiunilor internaționale",
+      "nota": "Act de modificare. Modificările sale sunt deja încorporate în forma consolidată a OUG nr. 202/2008.",
+      "legate": ["oug-202-2008"],
+      "surse": {"ro": [{"tip": "justro", "doc": 292023}]}
+    },
+    {
+      "id": "opanaf-405-2025",
+      "sectiune": "interna",
+      "scurt": "Ordinul ANAF nr. 405/2025",
+      "titlu": "Ordinul președintelui ANAF nr. 405/2025 pentru aprobarea Procedurii privind modalitatea de ducere la îndeplinire a atribuțiilor ANAF în domeniul sancțiunilor internaționale",
+      "legate": ["oug-202-2008"],
+      "surse": {"ro": [{"tip": "justro", "doc": 295987, "anexe": [{"doc": 295988, "prefix": "procedura-"}]}]}
+    },
+    {
+      "id": "reg-ue-833-2014",
+      "sectiune": "europeana",
+      "scurt": "Regulamentul (UE) nr. 833/2014",
+      "titlu": "Regulamentul (UE) nr. 833/2014 al Consiliului privind măsuri restrictive având în vedere acțiunile Rusiei de destabilizare a situației din Ucraina",
+      "nota": "Text consolidat, cu scop informativ. Fac fidelitate textele publicate în Jurnalul Oficial al UE. Anexele nu sunt incluse.",
+      "legate": ["dec-pesc-512-2014", "oug-202-2008"],
+      "surse": {"ro": [{"tip": "cellar", "celex": "32014R0833"}]}
+    },
+    {
+      "id": "reg-ue-269-2014",
+      "sectiune": "europeana",
+      "scurt": "Regulamentul (UE) nr. 269/2014",
+      "titlu": "Regulamentul (UE) nr. 269/2014 al Consiliului privind măsuri restrictive în raport cu acțiunile care subminează sau amenință integritatea teritorială, suveranitatea și independența Ucrainei",
+      "nota": "Text consolidat, cu scop informativ. Fac fidelitate textele publicate în Jurnalul Oficial al UE. Anexele nu sunt incluse.",
+      "legate": ["oug-202-2008"],
+      "surse": {"ro": [{"tip": "cellar", "celex": "32014R0269"}]}
+    },
+    {
+      "id": "dec-pesc-512-2014",
+      "sectiune": "europeana",
+      "scurt": "Decizia 2014/512/PESC",
+      "titlu": "Decizia 2014/512/PESC a Consiliului privind măsuri restrictive având în vedere acțiunile Rusiei de destabilizare a situației din Ucraina",
+      "nota": "Text consolidat, cu scop informativ. Fac fidelitate textele publicate în Jurnalul Oficial al UE. Anexele nu sunt incluse.",
+      "legate": ["reg-ue-833-2014"],
+      "surse": {"ro": [{"tip": "cellar", "celex": "32014D0512"}]}
+    },
+    {
+      "id": "statutul-roma",
+      "sectiune": "conventii",
+      "scurt": "Statutul de la Roma (CPI)",
+      "titlu": "Statutul de la Roma al Curții Penale Internaționale (17 iulie 1998)",
+      "nota": "Traducere publicată în Monitorul Oficial nr. 211 din 28 martie 2002.",
+      "surse": {"ro": [{"tip": "justro", "doc": 34774}]}
+    },
+    {
+      "id": "viena-1961",
+      "sectiune": "conventii",
+      "scurt": "Convenția de la Viena, 1961",
+      "titlu": "Convenția de la Viena cu privire la relațiile diplomatice (18 aprilie 1961)",
+      "surse": {
+        "ro": [{"tip": "justro", "doc": 21262}],
+        "en": [{"tip": "pdf_en", "fisier": "surse/conventii/viena-1961-diplomatice.en.pdf"}]
+      }
+    },
+    {
+      "id": "viena-1963",
+      "sectiune": "conventii",
+      "scurt": "Convenția de la Viena, 1963",
+      "titlu": "Convenția de la Viena cu privire la relațiile consulare (24 aprilie 1963)",
+      "surse": {
+        "ro": [{"tip": "justro", "doc": 75866}],
+        "en": [{"tip": "pdf_en", "fisier": "surse/conventii/viena-1963-consulare.en.pdf"}]
+      }
+    },
+    {
+      "id": "viena-1969",
+      "sectiune": "conventii",
+      "scurt": "Convenția de la Viena, 1969",
+      "titlu": "Convenția de la Viena privind dreptul tratatelor (23 mai 1969)",
+      "nota": "Text disponibil momentan doar în limba engleză (UN Treaty Series, vol. 1155, p. 331).",
+      "surse": {"en": [{"tip": "pdf_en", "fisier": "surse/conventii/viena-1969-tratate.en.pdf"}]}
+    }
+  ]
+}
